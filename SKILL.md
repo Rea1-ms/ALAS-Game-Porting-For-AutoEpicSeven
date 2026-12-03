@@ -1,7 +1,7 @@
 ---
 name: alas-game-porting-for-autoepicseven
 description: >
-  Load when the user asks to develop, port, debug, review, or test AutoEpicSeven/E7 automation: ALAS state loops, pages/routes, assets/cropping, OCR, server/language dispatch, config visibility, scheduling, event announcement checks/calendars/archival, offline replay, coverage, uv dependencies, CI, or commit messages. Also load for explicit $alas-game-porting-for-autoepicseven requests. Do not use for Epic Seven gameplay advice, unrelated Python/testing projects, or standalone Alasio/frontend migration.
+  Load when the user asks to develop, port, debug, review, or test AutoEpicSeven/E7 automation: ALAS state loops, pages/routes, assets/cropping, OCR, server/language dispatch, config visibility, scheduling, event announcements/calendars/archival, redeem code tracking, offline replay, coverage, uv dependencies, CI, or commit messages. Also load for explicit $alas-game-porting-for-autoepicseven requests. Do not use for Epic Seven gameplay advice, unrelated Python/testing projects, or standalone Alasio/frontend migration.
 ---
 
 # AutoEpicSeven ALAS Game Porting
@@ -39,7 +39,7 @@ Version: 0.9 (2026-11-06)
 | 棋盘边框缺失、占格不全或下场后无法放回 | `references/recognition-and-decision.md#定位锚点与完整占格`、`references/development-lessons.md#重复分支与恢复往返`；按 `references/offline-testing.md` 验证完整往返 |
 | 战败回合不变、短暂结果漏拍 | `references/recognition-and-decision.md#战斗返回与生命变化`、`references/offline-testing.md`；先核对本次战斗及完整返回证据 |
 | 滚动漏读、偏好回退、未决策略与禁用分支、分阶段预算、集合属性决策、领奖或结果采样 | `references/recognition-and-decision.md`（识别与决策经验）、`references/offline-testing.md`（离线测试与验收） |
-| 活动公告巡查、活动与赛季时间表、分服对齐或过期玩法归档 | `references/activity-maintenance.md`（活动维护）；巡查先看其中的官方来源，涉及配置显隐时同时读 `references/wiki-guidance.md#配置项显示与隐藏` |
+| 活动公告巡查、兑换码记录、活动与赛季时间表、分服对齐或过期玩法归档 | `references/activity-maintenance.md`（活动维护）；巡查先看官方来源及“兑换码记录”，涉及配置显隐时同时读 `references/wiki-guidance.md#配置项显示与隐藏` |
 | 新增任务配置、调整选项显示或隐藏、GUI（图形界面）、调度入口 | `references/task-checklist.md` 的配置章节、`references/wiki-guidance.md#配置项显示与隐藏`（先区分固定隐藏、字段联动与整项任务入口） |
 | 修复识别、流程问题；新增测试、样本、回放或覆盖率 | `references/offline-testing.md`、`references/development-lessons.md`，按统一入口验证 |
 | 安装环境、运行与开发依赖分组、uv（依赖管理工具）或锁文件维护 | `references/dependencies.md`（依赖约定）；依赖或工作流实际变更同时读离线规范 |
